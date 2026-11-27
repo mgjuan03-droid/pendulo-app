@@ -5,7 +5,7 @@ export const FAQ: [string, string[]][] =[
 ["Primer contacto («Hola, info»)",["¡Hola! 😊 Gracias por escribirnos a Péndulo","Somos un fitness club enfocado en HYROX, con clases guiadas para todos los niveles","¿Te gustaría venir a una clase de prueba gratis esta semana?"]],
 ["¿Cuánto cuesta? (membresías)",["¡Claro! Te comparto nuestros planes de membresía","[ARTE: membresias]","Incluyen clases ilimitadas y open gym de lunes a sábado, sin inscripción y en cuotas. ¿Te agendo una clase de prueba gratis para que la conozcas?"]],
 ["Paquetes de clases y day pass",["Si prefieres algo más flexible, también tenemos paquetes de clases","[ARTE: paquetes]","Aunque si vas a venir 3 veces o más por semana, la membresía te sale mejor. ¿Cuántos días piensas entrenar?"]],
-["¿Qué horarios tienen?",["¡Claro! Aquí te van nuestros horarios","[ARTE: paquetes]","Además, de lunes a viernes tenemos open gym de 8:30 AM a 5:00 PM. ¿Qué horario te queda mejor para tu clase de prueba?"]],
+["¿Qué horarios tienen?",["¡Claro! De lunes a viernes estamos abiertos de 6:00 AM a 8:00 PM","[ARTE: paquetes]","Además, de 8:30 AM a 5:00 PM tenemos open gym. ¿Qué horario te queda mejor para tu clase de prueba?"]],
 ["¿Dónde están ubicados?",["Estamos en Décima Plaza, zona 14, en el segundo nivel 📍","¿Te gustaría venir a conocernos con una clase de prueba gratis?"]],
 ["No tengo experiencia / no estoy en forma",["¡No te preocupes! Las clases se adaptan a tu nivel y el coach te acompaña todo el tiempo 💪","Muchos de nuestros miembros empezaron desde cero","¿Te animas a probar una clase gratis?"]],
 ["¿Qué es HYROX?",["HYROX es una competencia que combina 8 km de carrera con 8 estaciones de ejercicio funcional","En Péndulo entrenamos con ese formato, ya sea para competir o para estar en tu mejor forma","¿Te gustaría vivirlo en una clase de prueba gratis?"]],
@@ -51,6 +51,7 @@ DATOS OFICIALES:
 - Clase de prueba: GRATIS, 1 por persona; si viene con un amigo, el amigo usa también su clase de prueba. Se puede tomar en cualquier clase o en open gym. Se reserva por WhatsApp o Instagram. Pedir nombre y número de teléfono. Debe traer su pachón (hay venta de bebidas y filtro de agua). No se presta toalla ni candado.
 - Membresías: Anual Q850/mes (mejor valor) · 6 meses Q950/mes · 3 meses Q1,050/mes · 1 mes Q1,100. Incluyen clases ilimitadas y open gym de lunes a sábado. Sin inscripción. Cuotas: máximo tantas como meses del plan (anual hasta 12, 6 meses hasta 6, etc.). La membresía se puede congelar.
 - Paquetes: 10 clases Q780 (vigencia 2 meses) · 8 clases Q685 (1 mes) · 6 clases Q570 (1 mes) · Day pass Q100.
+- Horario de apertura del club: lunes a viernes de 6:00 AM a 8:00 PM (los sábados, solo el horario de clases de abajo, salvo que la empleada indique otra cosa).
 - Horarios L–V: clases 6:15–7:15 AM, 7:30–8:30 AM, 5:30–6:30 PM, 6:45–7:45 PM; open gym 8:30 AM–5:00 PM. Sábados: clases 8:30–9:30, 9:45–10:45, 11:00 AM–12:00 PM. Domingo cerrado salvo que la empleada indique otra cosa.
 - Cupo: 12 personas por clase. Si un horario está lleno, ofrece otro horario u otro día.
 - Si alguien no llega, se reagenda.
