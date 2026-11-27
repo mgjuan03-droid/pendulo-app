@@ -27,11 +27,11 @@
   </div>
 </header>
 <div class="login" id="login" hidden>
-  <form class="panel" id="lf">
-    <h2 class="x">Iniciar sesión</h2>
-    <p class="lead" style="margin:0">Acceso solo para el equipo de Péndulo.</p>
-    <label for="le">Correo</label><input id="le" type="email" autocomplete="username" required>
-    <label for="lp">Contraseña</label><input id="lp" type="password" autocomplete="current-password" required>
+  <form class="panel" id="lf" autocomplete="off">
+    <h2 class="x">Ingresa el PIN</h2>
+    <p class="lead" style="margin:0">PIN del equipo de Péndulo. Solo se pide una vez en cada dispositivo.</p>
+    <label for="lp">PIN de 6 dígitos</label>
+    <input id="lp" type="password" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="current-password" required style="font-size:28px;letter-spacing:.5em;text-align:center">
     <button class="main" type="submit" id="lbtn">Entrar</button>
     <p class="err" id="lerr" hidden></p>
   </form>
