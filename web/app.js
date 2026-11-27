@@ -1,6 +1,6 @@
 // Péndulo · Asistente de mensajes — app del equipo de recepción.
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2.45.4";
-import { SUPABASE_URL, SUPABASE_ANON_KEY, TEAM_EMAIL } from "./config.js";
+import { SUPABASE_URL, SUPABASE_ANON_KEY } from "./config.js";
 import { FAQ } from "./faq.js";
 
 const sb = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
@@ -271,15 +271,10 @@ $("f").addEventListener("submit", async (e) => {
 // ---------- sesión ----------
 $("lf").addEventListener("submit", async (e) => {
   e.preventDefault();
-  const pin = $("lp").value.replace(/\D/g, "");
-  if (pin.length !== 6) { $("lerr").textContent = "El PIN tiene 6 dígitos."; $("lerr").hidden = false; return; }
   $("lbtn").disabled = true; $("lerr").hidden = true;
-  const { error } = await sb.auth.signInWithPassword({ email: TEAM_EMAIL, password: pin });
+  const { error } = await sb.auth.signInWithPassword({ email: $("le").value.trim(), password: $("lp").value });
   $("lbtn").disabled = false;
-  if (error) {
-    $("lerr").textContent = /rate|too many/i.test(error.message || "") ? "Demasiados intentos. Espera unos minutos." : "PIN incorrecto.";
-    $("lerr").hidden = false; $("lp").value = ""; $("lp").focus();
-  }
+  if (error) { $("lerr").textContent = "Correo o contraseña incorrectos."; $("lerr").hidden = false; }
 });
 $("logout").addEventListener("click", () => sb.auth.signOut());
 
@@ -289,7 +284,7 @@ async function onSession(session) {
   $("login").hidden = inApp; $("app").hidden = !inApp; $("who").hidden = !inApp;
   document.querySelector(".tabs").style.visibility = inApp ? "" : "hidden";
   if (inApp) {
-    $("whoname").textContent = "Equipo Péndulo";
+    $("whoname").textContent = session.user.email || "";
     if (!started) { started = true; await loadClients(); subscribe(); }
   } else {
     started = false; clients = []; msgs = {}; cur = null;
