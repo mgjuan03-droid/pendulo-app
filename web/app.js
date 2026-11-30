@@ -27,13 +27,14 @@ function copyBtn(get, el) {
 }
 const ARTS = {
   membresias: { src: "arte-membresias.png", alt: "Arte de planes de membresía de Péndulo" },
-  paquetes: { src: "arte-paquetes-horarios.png", alt: "Arte de paquetes de clases y horarios de Péndulo" },
+  paquetes: { src: "arte-paquetes-horarios.png", alt: "Arte de paquetes de clases de Péndulo" },
+  horarios: { src: "arte-horarios.png", alt: "Arte de horarios de clase y open gym de Péndulo" },
 };
 function artKey(m) {
   const x = /^\[\s*arte\s*:\s*([a-zá-ú\s-]+)\]$/i.exec(m.trim());
   if (!x) return null;
   const k = norm(x[1]);
-  return k.startsWith("memb") ? "membresias" : k.startsWith("paq") || k.startsWith("hor") ? "paquetes" : null;
+  return k.startsWith("memb") ? "membresias" : k.startsWith("hor") ? "horarios" : k.startsWith("paq") ? "paquetes" : null;
 }
 async function copyImg(src, el) {
   const o = el.textContent;
@@ -83,6 +84,7 @@ $("s").addEventListener("input", renderFaq);
 renderFaq();
 $("arts").appendChild(artCard("membresias"));
 $("arts").appendChild(artCard("paquetes"));
+$("arts").appendChild(artCard("horarios"));
 
 // pestañas móviles Asistente / Guía
 document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => {

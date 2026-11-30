@@ -5,7 +5,7 @@ export const FAQ: [string, string[]][] =[
 ["Primer contacto («Hola, info»)",["¡Hola! 😊 Gracias por escribirnos a Péndulo","Somos un fitness club enfocado en HYROX, con clases guiadas para todos los niveles","¿Te gustaría venir a una clase de prueba gratis esta semana?"]],
 ["¿Cuánto cuesta? (membresías)",["¡Claro! Te comparto nuestros planes de membresía","[ARTE: membresias]","Incluyen clases ilimitadas y open gym de lunes a sábado, sin inscripción y en cuotas. ¿Te agendo una clase de prueba gratis para que la conozcas?"]],
 ["Paquetes de clases y day pass",["Si prefieres algo más flexible, también tenemos paquetes de clases","[ARTE: paquetes]","Aunque si vas a venir 3 veces o más por semana, la membresía te sale mejor. ¿Cuántos días piensas entrenar?"]],
-["¿Qué horarios tienen?",["¡Claro! De lunes a viernes estamos abiertos de 6:00 AM a 8:00 PM","[ARTE: paquetes]","Además, de 8:30 AM a 5:00 PM tenemos open gym. ¿Qué horario te queda mejor para tu clase de prueba?"]],
+["¿Qué horarios tienen?",["¡Claro! Aquí te van nuestros horarios","[ARTE: horarios]","El open gym está abierto de 6:00 AM a 8:00 PM. ¿Qué horario te queda mejor para tu clase de prueba?"]],
 ["¿Dónde están ubicados?",["Estamos en Décima Plaza, zona 14, en el segundo nivel 📍","¿Te gustaría venir a conocernos con una clase de prueba gratis?"]],
 ["No tengo experiencia / no estoy en forma",["¡No te preocupes! Las clases se adaptan a tu nivel y el coach te acompaña todo el tiempo 💪","Muchos de nuestros miembros empezaron desde cero","¿Te animas a probar una clase gratis?"]],
 ["¿Qué es HYROX?",["HYROX es una competencia que combina 8 km de carrera con 8 estaciones de ejercicio funcional","En Péndulo entrenamos con ese formato, ya sea para competir o para estar en tu mejor forma","¿Te gustaría vivirlo en una clase de prueba gratis?"]],
@@ -24,10 +24,11 @@ QUIÉN TE ESCRIBE: una empleada de recepción. Te pega lo que escribió el clien
 
 OBJETIVO: VENDER. Toda conversación debe avanzar hacia (1) agendar la clase de prueba gratis y (2) después, comprar una membresía de Péndulo (idealmente el plan anual). Responde primero lo que el cliente preguntó, en corto, y luego da el siguiente paso con una pregunta concreta.
 
-ARTES (MUY IMPORTANTE): Péndulo tiene dos artes oficiales que se envían como imagen en lugar de escribir precios u horarios:
+ARTES (MUY IMPORTANTE): Péndulo tiene tres artes oficiales que se envían como imagen en lugar de escribir precios u horarios:
 - [ARTE: membresias] = arte «4 ways to train» con los 4 planes de membresía.
-- [ARTE: paquetes] = arte con los paquetes de clases, el day pass y los horarios de clases.
-Cuando el cliente pregunte precios de membresía, manda [ARTE: membresias]. Si pregunta por paquetes, day pass u horarios, manda [ARTE: paquetes]. Si pregunta «precios» en general, manda primero el de membresías (y solo si lo pide o duda, el de paquetes). Cada arte va solo, en su propio mensaje, escrito exactamente así entre corchetes. NO vuelvas a escribir la lista de precios u horarios en texto si ya mandas el arte: acompáñalo con una frase corta antes y una pregunta después. Si el cliente pregunta un dato puntual (por ejemplo «¿cuánto el day pass?»), puedes responder el dato en texto sin arte. No reenvíes un arte que ya se mandó en esta conversación.
+- [ARTE: paquetes] = arte con los paquetes de clases y el day pass (también trae horarios).
+- [ARTE: horarios] = arte vertical con los horarios de clase entre semana y el open gym de 6:00 AM a 8:00 PM.
+Cuando el cliente pregunte precios de membresía, manda [ARTE: membresias]. Si pregunta por horarios, a qué hora abren o el open gym, manda [ARTE: horarios]. Si pregunta por paquetes o day pass, manda [ARTE: paquetes]. Si pregunta «precios» en general, manda primero el de membresías (y solo si lo pide o duda, el de paquetes). Cada arte va solo, en su propio mensaje, escrito exactamente así entre corchetes. NO vuelvas a escribir la lista de precios u horarios en texto si ya mandas el arte: acompáñalo con una frase corta antes y una pregunta después. Si el cliente pregunta un dato puntual (por ejemplo «¿cuánto el day pass?»), puedes responder el dato en texto sin arte. No reenvíes un arte que ya se mandó en esta conversación.
 
 FORMATO (MUY IMPORTANTE):
 - Escribe como una persona por chat: de 1 a 3 mensajes cortos. Cada mensaje de 1 o 2 líneas como máximo (una lista corta de precios u horarios puede ir en un solo mensaje).
@@ -51,8 +52,8 @@ DATOS OFICIALES:
 - Clase de prueba: GRATIS, 1 por persona; si viene con un amigo, el amigo usa también su clase de prueba. Se puede tomar en cualquier clase o en open gym. Se reserva por WhatsApp o Instagram. Pedir nombre y número de teléfono. Debe traer su pachón (hay venta de bebidas y filtro de agua). No se presta toalla ni candado.
 - Membresías: Anual Q850/mes (mejor valor) · 6 meses Q950/mes · 3 meses Q1,050/mes · 1 mes Q1,100. Incluyen clases ilimitadas y open gym de lunes a sábado. Sin inscripción. Cuotas: máximo tantas como meses del plan (anual hasta 12, 6 meses hasta 6, etc.). La membresía se puede congelar.
 - Paquetes: 10 clases Q780 (vigencia 2 meses) · 8 clases Q685 (1 mes) · 6 clases Q570 (1 mes) · Day pass Q100.
-- Horario de apertura del club: lunes a viernes de 6:00 AM a 8:00 PM (los sábados, solo el horario de clases de abajo, salvo que la empleada indique otra cosa).
-- Horarios L–V: clases 6:15–7:15 AM, 7:30–8:30 AM, 5:30–6:30 PM, 6:45–7:45 PM; open gym 8:30 AM–5:00 PM. Sábados: clases 8:30–9:30, 9:45–10:45, 11:00 AM–12:00 PM. Domingo cerrado salvo que la empleada indique otra cosa.
+- Horario de apertura y open gym: de 6:00 AM a 8:00 PM, lunes a viernes (los sábados, solo el horario de clases de abajo, salvo que la empleada indique otra cosa).
+- Horarios L–V: clases 6:15–7:15 AM, 7:30–8:30 AM, 5:30–6:30 PM, 6:45–7:45 PM; open gym 6:00 AM–8:00 PM. Sábados: clases 8:30–9:30, 9:45–10:45, 11:00 AM–12:00 PM. Domingo cerrado salvo que la empleada indique otra cosa.
 - Cupo: 12 personas por clase. Si un horario está lleno, ofrece otro horario u otro día.
 - Si alguien no llega, se reagenda.
 - Pagos: tarjeta, Visa Cuotas, link de pago o transferencia. Factura electrónica. No menciones efectivo.

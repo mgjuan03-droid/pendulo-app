@@ -63,10 +63,11 @@ button:disabled{opacity:.55;cursor:default}
 .bub button{min-height:36px;padding:0 12px;font-size:13px;flex:none}
 .bubs{display:flex;flex-direction:column;gap:6px}
 .art{background:var(--out);border-radius:16px 16px 16px 4px;padding:8px;max-width:300px}
-.art img{display:block;width:100%;height:auto;border-radius:10px;background:#131313;aspect-ratio:4/5}
+.art img{display:block;width:100%;height:auto;border-radius:10px;background:#131313}
 .artbar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 4px 2px;font-size:13px;color:var(--outInk);flex-wrap:wrap}
 .artbar button{min-height:36px;padding:0 12px;font-size:13px}
-.arts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-bottom:18px}
+.arts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:18px;align-items:start}
+.arts .artbar{font-size:12px}.arts .artbar button{padding:0 8px;font-size:12px}
 .arts .art{max-width:none}
 .note{font-size:14px;background:var(--soft);border-left:4px solid var(--race);border-radius:8px;padding:10px 12px;white-space:pre-wrap;margin-bottom:8px}
 .faq .bubs{padding:0 0 12px}
@@ -102,3 +103,4 @@ button.sm{min-height:40px;padding:0 14px;flex:none}
 .artbar a{font-size:13px;color:var(--outInk)}
 #whoname{max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media(max-width:600px){#whoname{display:none}}
+.msg .art:has(img[src*="arte-horarios"]){max-width:220px}
